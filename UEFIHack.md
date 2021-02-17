@@ -22,4 +22,4 @@ resolution=-1x-1
 debug=1
 ```
 
-This module does not support configuration changes manually. The only module marked as Allow-ModifyConfig by this module is ml.coresdev.blackf8.blackf8_uefilogochanger (UEFILogoChanger). The configuration for this module will be protected by the c0deblack loader unless UEFILogoChanger calls the RequestConfigModifyPermission() in blackf8.h.
+This module does not support configuration changes manually. The only module marked as Allow-ModifyConfig by this module is ml.coresdev.blackf8.blackf8_uefilogochanger (UEFILogoChanger). The configuration for this module will be protected by the c0deblack loader.
